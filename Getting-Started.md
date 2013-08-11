@@ -1,6 +1,6 @@
 # Requirements
 
-  * A Gmail or Google Apps mail account
+  * A Gmail or Google Apps mail account (or see below)
   * Python 2.5 or later
 
 # Installation
@@ -45,3 +45,11 @@ The output is in HTML, placed in `out/index.html`. Open that in your favorite we
 You can pass in `--record` and `--replay` as command line arguments to respectively capture and play black message fetches from the IMAP server. This is meant to aid in development by speeding up data fetches.
 
 `--max_messages=NNNN` can be used to limit the number of messages that are fetched. Normally the most recent messages are selected, use `--random_subset` to specify that the messages be chosen over all the messages.
+
+# Personal IMAP server
+
+If you are using your personal IMAP server, adjust the commandline options appropriately and edit the `mail.py` variables `MAILBOX_GMAIL_ALL_MAIL` and `MAILBOX_GMAIL_PREFIX` appropriately (e.g. `INBOX` and `.` or `sent` and `/`, depends on your folder setup).
+
+# Errata
+
+Running on more than about 25k messages may hit a recursion limit in jwzthreading.py - try reducing the number of messages.
