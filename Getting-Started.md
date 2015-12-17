@@ -32,16 +32,16 @@ python main.py \
   --skip_labels
 ```
 
-or for non-gmail folders, something like this:
+or for non-gmail servers, something like this:
 ```
 python main.py \
-  --server=imap.server.name 
-  --use_ssl 
-  --username=your@mail.com 
-  --me="your@mail.com, alias@mail.com"
-  --skip_labels 
-  --mailbox="/" 
-  --recursive 
+  --server=imap.server.name \
+  --use_ssl \
+  --username=your@mail.com \
+  --me="your@mail.com, alias@mail.com" \
+  --skip_labels \
+  --mailbox="/" \
+  --recursive \
   --excludeMailboxes="Contacts, Calendar"
 ```
 
