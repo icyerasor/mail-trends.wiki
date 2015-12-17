@@ -32,6 +32,19 @@ python main.py \
   --skip_labels
 ```
 
+or for non-gmail folders, something like this:
+```
+python main.py \
+  --server=imap.server.name 
+  --use_ssl 
+  --username=your@mail.com 
+  --me="your@mail.com, alias@mail.com"
+  --skip_labels 
+  --mailbox="/" 
+  --recursive 
+  --excludeMailboxes="Contacts, Calendar"
+```
+
 You will be prompted for the password for your account (you can also use `--password=` to specify it as an argument. The `--me` argument lets you specify what emails should be considered as being sent to/from you.
 
 The output is in HTML, placed in `out/index.html`. Open that in your favorite web browser.
