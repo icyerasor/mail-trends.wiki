@@ -46,6 +46,12 @@ You can pass in `--record` and `--replay` as command line arguments to respectiv
 
 `--max_messages=NNNN` can be used to limit the number of messages that are fetched. Normally the most recent messages are selected, use `--random_subset` to specify that the messages be chosen over all the messages.
 
+`--mailbox="/"` can be used to run this on standard imap accounts. --mailbox="FolderName" would just process mails in the given folder.
+
+`--recursive` might be added to scan subfolders of the selected folder, implicitly set when using `--mailbox="/"`.
+
+`--excludeMailboxes="Contacts, Calendar"` can be used to exclude foldernames. Absolute paths must be used, i.e. folder1/subfolder.
+
 # Personal IMAP server
 
 If you are using your personal IMAP server, adjust the commandline options appropriately and edit the `mail.py` variables `MAILBOX_GMAIL_ALL_MAIL` and `MAILBOX_GMAIL_PREFIX` appropriately (e.g. `INBOX` and `.` or `sent` and `/`, depends on your folder setup).
